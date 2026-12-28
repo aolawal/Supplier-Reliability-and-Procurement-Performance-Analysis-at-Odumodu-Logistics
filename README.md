@@ -276,15 +276,16 @@ Five Power BI pages, each filterable by year, month, warehouse, product category
 | Lead-Time Reliability Analysis | Expected vs. actual lead times, supplier-level variance and monthly performance trends. |
 | Supplier Quality & Order Fulfilment | Defect rates by supplier and shipping mode, alongside lead-time variance by shipping mode. |
 
-<img width="922" height="523" alt="image" src="https://github.com/user-attachments/assets/1b282ec1-9127-413a-a114-aa5acc9ca193" />
+<img width="921" height="524" alt="image" src="https://github.com/user-attachments/assets/7377fdcb-4871-4f18-80ac-87e86721a731" />
 
-<img width="926" height="522" alt="image" src="https://github.com/user-attachments/assets/12ecad9e-f083-4554-b2a9-62df379c70b6" />
+<img width="931" height="522" alt="image" src="https://github.com/user-attachments/assets/66e3a655-ec98-4eec-bacb-63094e748b0f" />
 
-<img width="920" height="523" alt="image" src="https://github.com/user-attachments/assets/d8e4d8b5-3024-4fe3-a690-fe8365a24ad5" />
+<img width="931" height="524" alt="image" src="https://github.com/user-attachments/assets/f983f996-eb7a-4800-b8b5-758d1723f0c3" />
 
-<img width="926" height="520" alt="image" src="https://github.com/user-attachments/assets/1bd4227f-5646-4249-92d6-f713d46d15f4" />
+<img width="929" height="527" alt="image" src="https://github.com/user-attachments/assets/5476d023-f622-4fb4-9516-8973142a8a54" />
 
-<img width="920" height="524" alt="image" src="https://github.com/user-attachments/assets/e98821e0-193d-4dec-8eaf-fd3ac94f804a" />
+<img width="926" height="527" alt="image" src="https://github.com/user-attachments/assets/07ff6dbf-5a5c-4bed-947d-73e130ad2942" />
+
 
 # Executive Conclusion
 
